@@ -6,17 +6,12 @@
   - [Users](#users)
     - [Aiden (aiden)](#aiden-aiden)
       - [Info](#info)
-      - [Theme](#theme)
-      - [Username](#username)
       - [Appearance](#appearance)
     - [Sam Flynn (eightynine4ever)](#sam-flynn-eightynine4ever)
       - [Info](#info-1)
-      - [Theme](#theme-1)
-      - [Username](#username-1)
       - [Appearance](#appearance-1)
     - [Kevin Flynn (creator4983)](#kevin-flynn-creator4983)
-      - [Theme](#theme-2)
-      - [Username](#username-2)
+      - [Info](#info-2)
       - [Appearance](#appearance-2)
 
 ## Users
@@ -26,12 +21,6 @@
 | Username |    Theme    |
 | :------: | :---------: |
 |  aiden   | Encom OS-12 |
-
-#### Theme
-* Encom OS-12
-
-#### Username
-* aiden
 
 #### Appearance 
 * Regular Encom OS-12 present within Tron: Legacy.
@@ -51,28 +40,16 @@
 | :-------------: | :--------------------: |
 | eightynine4ever | Encom OS-12 (stripped) |
 
-#### Theme
-* Encom OS-12
-
-#### Username
-* eightynine4ever
-
 #### Appearance
 * More stripped down, rooted-like version
 * No fancy visualizers unless needed
 * More of like a "hacker" vibe but with regular colours instead of green.
 
 ### Kevin Flynn (creator4983)
+#### Info
 |  Username   |  Theme  |
 | :---------: | :-----: |
 | creator4983 | SolarOS |
-
-
-#### Theme
-* SolarOS
-
-#### Username
-* creator4983
 
 #### Appearance
 * As shown in the images within ```/reference-images/```
