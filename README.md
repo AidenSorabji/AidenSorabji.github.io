@@ -36,7 +36,7 @@ This branch covers the progess being made to redesign my website for the 2027 ye
   - [ ] Interesting transitions in other parts of the GUI
 ### Back-End
 - [ ] Access to previous redesigns
-  - File System: 
+  - File System: <!--Update This-->
 ```
           .
           ├── assets
@@ -51,7 +51,7 @@ This branch covers the progess being made to redesign my website for the 2027 ye
           │   └── script.js
           └── index.html
 ```
-  - The 2026 redesign files are visible right now within ```/root/``` to reuse for the 2027 redesign. They will eventually be removed.
+  - The 2026 redesign files are visible right now within ```/root``` to reuse for the 2027 redesign. They will eventually be removed.
 - [ ] Full HDR Support
 - [ ] Optimization
   - [ ] Reuse of functions 
